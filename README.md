@@ -4,15 +4,6 @@
 
 I enjoy building applications, exploring technologies and strengthening my programming skills through practical projects.
 
-<p align="center">
-  <a href="https://github.com/haaritha-2006">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/haaritha07">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
 ---
 
 ## 🛠️ Technologies & Tools
@@ -117,13 +108,9 @@ A collection of frontend development practice and learning exercises.
   <a href="https://github.com/haaritha-2006">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:haarithasheik@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-</p>
-
-<p align="center">
-  <strong>Email:</strong> YOUR_EMAIL@example.com
 </p>
 
 ---
