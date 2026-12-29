@@ -1,4 +1,4 @@
-# Hi, I'm Haaritha S 👋
+# Hi, I'm Haaritha 👋
 
 **Computer Science Engineering Student | Java | Frontend Development | SQL**
 
