@@ -4,32 +4,41 @@
 
 I enjoy building applications, exploring technologies and strengthening my programming skills through practical projects.
 
+<p align="center">
+  <a href="https://github.com/haaritha-2006">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/haaritha07">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
 ---
 
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python" height="55" alt="Java and Python"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python&perline=4" height="80" alt="Java and Python"/>
 </p>
 
 ### Frontend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="HTML CSS JavaScript"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js&perline=4" height="80" alt="HTML, CSS and JavaScript"/>
 </p>
 
 ### Database
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql&perline=4" height="80" alt="MySQL"/>
 </p>
 
 ### Development Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" height="55" alt="Git GitHub VS Code Eclipse"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse&perline=4" height="80" alt="Git, GitHub, VS Code and Eclipse"/>
 </p>
 
 ---
@@ -43,28 +52,28 @@ I enjoy building applications, exploring technologies and strengthening my progr
     <td width="50%" valign="top">
       <h3>🩸 HemoLink</h3>
       <p>Java console-based blood donor management application.</p>
-      <p><strong>Technologies:</strong> Java · JDBC · MySQL</p>
-      <a href="https://github.com/haaritha-2006/HEMOLINK_JAVA-CONSOLE-APPLICATION">View Repository →</a>
+      <p><strong>Stack:</strong> Java · JDBC · MySQL</p>
+      <a href="https://github.com/haaritha-2006/HEMOLINK_JAVA-CONSOLE-APPLICATION">Explore Repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>💬 Multithreaded Chat Application</h3>
-      <p>A Java application exploring concurrent client communication using multithreading.</p>
-      <p><strong>Technology:</strong> Java</p>
-      <a href="https://github.com/haaritha-2006/MULTITHREADED-CHAT-APPLICATION_JAVA">View Repository →</a>
+      <p>A Java application exploring concurrent client communication through multithreading.</p>
+      <p><strong>Stack:</strong> Java</p>
+      <a href="https://github.com/haaritha-2006/MULTITHREADED-CHAT-APPLICATION_JAVA">Explore Repository →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>📁 File Handling Utility</h3>
-      <p>A Java utility project focused on file handling operations.</p>
-      <p><strong>Technology:</strong> Java</p>
-      <a href="https://github.com/haaritha-2006/FILE-HANDLING-UTILITY_JAVA">View Repository →</a>
+      <p>A Java project focused on file handling operations.</p>
+      <p><strong>Stack:</strong> Java</p>
+      <a href="https://github.com/haaritha-2006/FILE-HANDLING-UTILITY_JAVA">Explore Repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>☕ Java Programming Learning</h3>
-      <p>Java concepts, object-oriented programming, data structures and practice programs.</p>
-      <p><strong>Technology:</strong> Java</p>
-      <a href="https://github.com/haaritha-2006/Java-Programming-Learning">View Repository →</a>
+      <p>Java fundamentals, object-oriented programming, data structures and practice programs.</p>
+      <p><strong>Stack:</strong> Java</p>
+      <a href="https://github.com/haaritha-2006/Java-Programming-Learning">Explore Repository →</a>
     </td>
   </tr>
 </table>
@@ -75,7 +84,7 @@ I enjoy building applications, exploring technologies and strengthening my progr
 
 Java programming practice and problem-solving exercises.
 
-[View Repository →](https://github.com/haaritha-2006/java-programming-HackerRank)
+[Explore Repository →](https://github.com/haaritha-2006/java-programming-HackerRank)
 
 ### Frontend Development
 
@@ -83,42 +92,42 @@ Java programming practice and problem-solving exercises.
 
 A collection of frontend development practice and learning exercises.
 
-[View Repository →](https://github.com/haaritha-2006/FRONTEND_Learning)
+[Explore Repository →](https://github.com/haaritha-2006/FRONTEND_Learning)
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=haaritha-2006&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-  &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haaritha-2006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+## 📈 GitHub Contributions
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=haaritha-2006&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/haaritha-2006" alt="Haaritha's GitHub Contribution Graph"/>
 </p>
 
 ---
 
 ## 📫 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/haaritha07">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/haaritha-2006">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:YOUR_EMAIL@example.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
-**Email:** haarithasheik@gmail.com
+<p align="center">
+  <strong>Email:</strong> YOUR_EMAIL@example.com
+</p>
 
 ---
 
 <p align="center">
-  <i>Thank you for visiting my profile!</i>
+  <i>Thank you for visiting my GitHub profile!</i>
 </p>
